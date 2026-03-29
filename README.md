@@ -3,7 +3,7 @@
 ## Setup Rápido
 
 ```bash
-git clone <repo>
+git clone https://github.com/LucasReisVillasBoas/fullstack-challenge-crash-game
 cd fullstack-challenge
 bun install
 bun run docker:up
